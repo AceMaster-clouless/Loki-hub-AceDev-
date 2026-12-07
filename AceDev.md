@@ -2279,7 +2279,7 @@ end
 
 local lib = loadstring(game:HttpGet("https://raw.githubusercontent.com/bloxfruitsnokey/Banana/refs/heads/main/Banana/ui.luau"))()
 local v237 = lib:CreateWindow({
-	Title = "Loki hub [ AceDev ]",
+	Title = "Banana Hub",
 	Subtitle = "Blox Fruit Script",
 	Image = "rbxassetid://5009915795"
 })
@@ -10351,7 +10351,7 @@ do
 										wait()
 									end
 								end
-							elseif GetBP("Loki hub [ AceDev ]") then
+							elseif GetBP("Banana") then
 								if not GetBP("Pineapple") then
 									_tp(CFrame.new(-712.8272705078125, 98.577049255371094, 5711.9541015625))
 
@@ -10368,7 +10368,7 @@ do
 								_tp(CFrame.new(2286.0078125, 73.133918762207031, -7159.80908203125))
 
 								for _, descendant in pairs(workspace:GetDescendants()) do
-									if descendant.Name == "Loki hub [ AceDev ]" then
+									if descendant.Name == "Banana" then
 										descendant.Handle.CFrame = plr.Character.HumanoidRootPart.CFrame * CFrame.new(0, 1, 10)
 										wait()
 										firetouchinterest(plr.Character.HumanoidRootPart, descendant.Handle, 0)
@@ -10378,7 +10378,7 @@ do
 							end
 						end
 
-						local ok2 = not plr.Backpack:FindFirstChild("Loki hub [ AceDev ]")
+						local ok2 = not plr.Backpack:FindFirstChild("Banana")
 
 						if not ok2 then
 							ok2 = not plr.Backpack:FindFirstChild("Apple")
@@ -10409,7 +10409,7 @@ do
 							-- (could not be recovered)
 						end
 
-						if plr:FindFirstChild("Loki hub [ AceDev ]") then
+						if plr:FindFirstChild("Banana") then
 							if plr:FindFirstChild("Apple") then
 								if plr:FindFirstChild("Pineapple") then
 									repeat
@@ -31469,8 +31469,8 @@ do
 end
 
 lib:Notify({
-	Title = "Loki hub [ AceDev ]",
-	Description = " discord:@acemaster8",
-	Icon = "rbxassetid://71604097746016",
+	Title = "Banana Hub",
+	Description = "Banana Hub comeback",
+	Icon = "rbxassetid://5009915795",
 	Duration = 5
 })
