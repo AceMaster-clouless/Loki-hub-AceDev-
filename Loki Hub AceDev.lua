@@ -31545,6 +31545,6 @@ end
 lib:Notify({
 	Title = "Loki Hub [ AceDev ]",
 	Description = "Loki Hub [ AceDev ]",
-	Icon = "rbxassetid://71604097746016",
+	Icon = "https://create.roblox.com/store/asset/71604097746016",
 	Duration = 5
 })
